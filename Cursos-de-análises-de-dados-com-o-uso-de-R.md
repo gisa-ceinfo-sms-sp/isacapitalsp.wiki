@@ -1,4 +1,4 @@
-> **Cursos Integrados em Vigilância em Saúde**
+> > **Cursos Integrados em Vigilância em Saúde**
 
 A Abrasco – Associação Brasileira de Saúde Coletiva – com o apoio do Instituto Todos Pela Saúde e em parceria com a Universidade Federal de Santa Catarina (UFSC); Universidade Federal de Pelotas (UFPel) e Fundação Oswaldo Cruz (Fiocruz), apresenta os Cursos Integrados em Vigilância em Saúde visando o acesso à formação e qualificação do SUS.
 
@@ -22,7 +22,7 @@ Inscrições abertas
 Inscrições abertas
 [Saiba mais](https://abrasco.org.br/iniciativas/cursosvigilancia/plano-de-contingencia-para-doencas-transmissiveis-com-potencial-epidemico/)
 
-> **Curso de Introdução ao uso do software "R" aplicado à Vigilância em Saúde - 2024**
+>>  **Curso de Introdução ao uso do software "R" aplicado à Vigilância em Saúde - 2024**
 
 Com carga horária de 40h, o curso aborda técnicas e procedimentos básicos para manipular bancos de dados da vigilância que possibilitarão o aprimoramento da capacidade analítica, de forma a contribuir com a rotina de trabalho nos serviços de saúde, bem como com a formulação de documentos técnicos e melhor tomada de decisão pela gestão. 
 
