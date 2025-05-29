@@ -5,10 +5,7 @@ A Abrasco – Associação Brasileira de Saúde Coletiva – com o apoio do Inst
 São cursos online, articulados entre si, que vão possibilitar o aprendizado e a aprimoração do trabalho na vigilância em saúde. Versam sobre análise de dados para vigilância, investigação de surtos e epidemias, construção de planos de contingência e introdução à vigilância laboratorial e genômica.
 
 Independentes e gratuitos, os módulos foram pensados para estimular o aproveitamento integral dos conteúdos oferecidos. Explore cada curso, aprimore sua formação profissional e contribua com o fortalecimento do SUS.
-
 [https://abrasco.org.br/iniciativas/cursosvigilancia/](https://abrasco.org.br/iniciativas/cursosvigilancia/)
-
-**Cursos modulares**
 
 * Análise de dados para a vigilância em saúde
 Inscrições abertas
@@ -21,6 +18,7 @@ Inscrições abertas
 * Plano de contingência para doenças transmissíveis com potencial epidêmico
 Inscrições abertas
 [Saiba mais](https://abrasco.org.br/iniciativas/cursosvigilancia/plano-de-contingencia-para-doencas-transmissiveis-com-potencial-epidemico/)
+
 
 >>  **Curso de Introdução ao uso do software "R" aplicado à Vigilância em Saúde - 2024**
 
