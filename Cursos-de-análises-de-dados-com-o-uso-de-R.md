@@ -4,9 +4,11 @@ A Abrasco – Associação Brasileira de Saúde Coletiva – com o apoio do Inst
 
 São cursos online, articulados entre si, que vão possibilitar o aprendizado e a aprimoração do trabalho na vigilância em saúde. Versam sobre análise de dados para vigilância, investigação de surtos e epidemias, construção de planos de contingência e introdução à vigilância laboratorial e genômica.
 
-Independentes e gratuitos, os módulos foram pensados para estimular o aproveitamento integral dos conteúdos oferecidos. Explore cada curso, aprimore sua formação profissional e contribua com o fortalecimento do SUS.#
+Independentes e gratuitos, os módulos foram pensados para estimular o aproveitamento integral dos conteúdos oferecidos. Explore cada curso, aprimore sua formação profissional e contribua com o fortalecimento do SUS.
 
 [https://abrasco.org.br/iniciativas/cursosvigilancia/](https://abrasco.org.br/iniciativas/cursosvigilancia/)
+
+**Cursos modulares**
 
 * Análise de dados para a vigilância em saúde
 Inscrições abertas
